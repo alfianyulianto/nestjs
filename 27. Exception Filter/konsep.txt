@@ -1,0 +1,28 @@
+** Exception Filter **
+- NestJS memiliki fitur bernama Exception Filter, yang bertanggung jawab memproses Error uang tidak tertangani oleh aplikasi
+- Ketika ada Error yang tidak tertangani oleh aplikasi, Exception Filter akan menangkap error ini dan secara otomatis mengirim response yang lebih user-friendly ke pengguna aplikasi
+- Secara default, NestJS menyediakan Global Exception filter, yang mengubah error yang tidak tertangani oleh aplikasi menjadi error dalam bentuk JSON
+
+** Membuat Exception Filter **
+- Kadang kita tidak ingin menggunakan Global Exception Filter, kadang kita ingin membuat format HTTP Response sendiiri ketika terjadi Error
+- Kita bisa membuat Exeption Filter secara mandiri dengna membuat class turunan ExceptionFilter
+- Saat membuat Exception filter, kita perlu tentukan jenis Error yang akan ditangani menggunakan Decorator @Catch(ErrorType)
+
+** Menggunakan Filter **
+- Untuk menggunakan Filter kita bisa gunakan Decorator @UseFilters
+- Kita bisa gunakan @UseFilter di Method atau di Class Controller
+- Jika kita tempatkan di Class Controller, secara otomatis semua Route Metjod akan menggunakan Exception Filter yang kita sebutkan di @UseFilters
+
+** HTTP Exception **
+- NestJS menyediakan class Error bernama HTTP Exception, yang bisa kita gunakan untuk melakukan error, dan bisa diubah secara otomatis oleh global Exception Handler menjadi HTTP Response sesuai isi dari HttpException
+- HttpException memiliki attribute seperti eesponse dan status, yan digunakan untuk mengubah response HTTP dan status code HTTP
+
+** Global Exception Filter **
+- Jika kita memiliki Exception filter yang inign dijadikan Global di semua Controller dan Method Route
+- Kita bisa tambahkan Exepto=ion Filter teresebut ke NestJS Application
+
+** NOTE **
+- validation.filter.ts
+- app.controller.ts
+- main.ts
+- user.controller.ts/save

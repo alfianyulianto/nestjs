@@ -1,0 +1,17 @@
+** Logging **
+- NestJS secara default memiliki Logger sendiri untuk melakukan log informasi proses startup, atau ketika terjadi error di aplikasi
+- Secara default NestJS hanya akan melakukan logging ke Console dan berupa Text
+- Kadnag kita ingin menggunakan Logger yang lebih bagus seperti Winston
+- Untungnya NestJS menyediakan cara jika ingin mengganti Logger nya dengan cara membuat object LoggerService
+
+** Winston **
+- Misal sekarang kita coba akan menggunakan Winston sebagai Logger untuk aplikasi NestJS yang sudah kita buat
+- Kita bisa membuat class LoggerSErvbice sendiri, lalu mengubahnya menjadi Winston, atau kita bisa gunakan library nest-wiston
+- npm install --save nest-winston winston
+- https://github.com/gremo/nest-winston/tree/main
+
+** NOTE **
+- app.module.ts
+- user.module.ts
+- main.ts
+- user.respository.ts

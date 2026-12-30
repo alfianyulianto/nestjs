@@ -1,0 +1,9 @@
+** Controller **
+- Controller merupakan class yang menggunakan decorator @Controller
+- Controller bertugas sebagai claa untuk meresponse HTTP Request yang masuk dan mengembalikan HTTP Response
+- Setelah membuat Controller, kita perlu meregistrasikan Controller pada Module
+- Saat menggunakan decorator @Controller, kita bisa menentukan Prefix Path yang akan kita gunakan, misal @Controller("/api/users"), yang artinya Controller ini akan menerima request dari path dimulai dari /api/users
+
+** Membuat Controller **
+- Untuk membuat Controller, kita bisa lakukan secara manual, atau menggunakan perintah : nest generate controller name path
+- Jika menggunakan perintah nest, secara otomatis Controller akna diregistrasikan pada Module yang terdapat di path yang sama

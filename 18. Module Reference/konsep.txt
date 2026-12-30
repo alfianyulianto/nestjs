@@ -1,0 +1,7 @@
+** Module Reference **
+- NestJS menyediakan class bernama ModuleRef, yang bisa digunakan untuk mengambil data provider yang terdapat di aplikasi
+- Ini bisa membantu pada kasus kita tidak ingin melakukan dependency injection otomatis
+- Misal, kita hanya ingin mengambil dependency ketika dibutuhkan saja
+
+** NOTE **
+- member.service.ts

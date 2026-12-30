@@ -1,0 +1,18 @@
+** Shared Module **
+- Kita bisa melakukan import antar Module secara mudah ketika membuat Module
+- Dan karena Module itu singleton object, jadi kita tidak perlu khawatir ketika ada Module yang di-import oleh lebih dari satu Module, karena Module tersebut hanya akan dibuat sekali saja, tidak akan berkali-kali
+- Kita bisa melakukan import Module menggunakan attribute imports di Module
+
+
+** Sharing Module **
+- Secara defalult, Provider tidak di sharing keluar Module
+- Provider yang bisa digunakan di dalam Module itu sendiri
+- Jika kita ingin melakukan sharing Provider, kita harus menyebutkan pada attribute di Module
+- Dan hanya Provider yang di-export saja yang bisa digunakan oleh Module lain
+- Kita akan coba melakukan Sharing Module di materi selanjutnya
+
+
+** NOTE **
+- app.module.ts
+- app.controller.ts
+- user.module.ts

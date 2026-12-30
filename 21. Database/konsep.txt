@@ -1,0 +1,15 @@
+** Database **
+- NestJS sendiri tidak menyediakan fitur untuk Database atau ORM (Object Relational Mapping)
+- Namun, NestJS diintrgrasikan dengan banyak ORM yang populer seperti MikroORM, TypeORM, Sequlized, Prisma, Mongoose, dan lain-lain
+- https://docs.nestjs.com/data/drizzle
+- https://docs.nestjs.com/data/typeorm
+- https://docs.nestjs.com/data/prisma
+- https://docs.nestjs.com/data/mongodb
+- https://docs.nestjs.com/data/sequelize
+- https://docs.nestjs.com/data/mikroorm
+
+** Prisma **
+- Sebelumnya di kelas NodeJS kita sudah belajar Prisma, dan sekarang kita kaan coba menambahkan Prisma ke aplikasi NestJS yang sudah kita buat
+- https://www.prisma.io/docs/v7/prisma-orm/quickstart/mysql
+
+** NOTE **

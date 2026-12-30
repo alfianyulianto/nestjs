@@ -1,0 +1,9 @@
+** Global Module **
+- Jika kita memiliki Module yang sering digunakan di banyak Modyle lainnya, kita bisa jadikan sebuah module menjadi Global Module
+- Global Module secara otomatis di import di semua Module
+- Kita bisa gunakan decorator @Global untuk menjadikan sebuah Module menjadi Global Module
+
+** NOTE **
+- prisma.module.ts
+- user.module.ts
+- app.module.ta

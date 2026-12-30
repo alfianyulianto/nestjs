@@ -1,0 +1,13 @@
+** Mebuat Project **
+- Untuk membuat project baru NestJS, kita bias guankan perintah : nest new project-name
+- Kita akan diminta memilih beberapa pilihan ketika mebuat project NestJS
+- Setelah selesai, secara otomatis akan dibuatkan folder project-name beserta isi awal dari kode program NestJS
+
+** Struktur Folder **
+- /src berisi kode program aplikasi dan unit test
+- /test berisi kode integration test
+- Struktur Folder NestJS sangat sederhana sehingga tidak sulit untuk mempelajarinya
+
+** Menjalankan Aplikasi NestJS **
+- Semua instruksi untuk melakukan build, menjalankan aplikasi di mode development, menjalankan aplikasi di mode production, sampai menjalankan unti test, semua tersedia di file README.md
+- Atau untuk lebih detail, kita bisa lihat bagian scripts di package.json

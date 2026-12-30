@@ -1,0 +1,18 @@
+** Guard **
+- Saat membuat aplikasi, kadang proses Authentication bisa kita lakukan di Middleware, seperti  yang ebelumnya kita buat yaiut AuthMiddleware
+- Namun, selain proses Authentication, ada juga proses Authorization, yaitu mengecek apakah user berhak untuk emengakses aksi tersebut atau tidak
+- Middleware agak sulit digunakna untuk melakukan Auuthorization, karena Middleware tidak tahu route mana yang diakses, yang dia tahu hanya memanggil next()(bak itu next Middleware atau next Route)
+- NestJS menyediakan fitur guard untuk menangani masalah ini
+
+** Membuat Guard **
+- Untuk membuat Guard, kita bisa membuat class turunan dari CanActive
+- Atau bisa menggunakan perintah : nest generate nama path
+- Misal kita sekarnag akan coba tambahkan kolom role di module User, dan kita akan tambahkan Guard untuk memasikan bahwa cuma rile yang ditentukan yang bisa mengakses Route
+
+** Global Guard **
+- Jika kita tambahkan @UserGuard di Controller, secara otomatis maka seluruh Controller Method akan menggunakan Guard tersebut
+- Namun jika kita ingin membuat Global Guard, kita bisa menggunakan method useGlibalGuard() pada NestJS Application
+
+** NOTE **
+- role.guard.ts
+- user.controller.ts/current

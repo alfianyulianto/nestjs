@@ -1,0 +1,15 @@
+** Express HTTP Response **
+- Secara default, return value dari method di controller akan dijadikan response body untuk HTTP Response
+- Namun kita juga bisa menggunakan express.Response jika kita mau, kita cukup menggunakan dedorator @Res()
+- Jika kita mengguanakan express.Response, kita wajib mengirim response pada express.Response tersebut buka leat return value lagi
+- REKOMENDASI : walaupun kita bisa menggunakan object express.Response, namun direkomendasikan kita langsung mengguankan return value pada method nya
+- NestJS juga menyediakan Decorator yang bis adigunakan pada method untuk mengubah Response, yang akan kita bahasa selanjutnya
+
+** Response Decorator **
+- @HttpCode(code) untuk mengubah response status code
+- @Header(key, value) untuk mengubah response header
+- @Redirect(location, code) untuk melakukan redirect, lokasi redirect bisa diubah dengan mengembalikan data HttpRedirectResponse pada method nya
+- @Next() untuk express.NextFunction
+
+** NOTE **
+- user.controller.ts

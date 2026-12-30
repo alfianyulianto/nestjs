@@ -1,0 +1,25 @@
+** Pipe **
+- Saat kita menggunakan parameter di Controller Method, kadan kita berharap tipe data yang dikirim oleh pengguna sesuai dengan format yang kita inginkan
+- Misal kita ingin format data dalam bentuk number, string, boolean, Date atau yang lainnya
+- Pipe adalah fitur di NestJS yang bisa digunakna untuk melakukan transformasi (perubahan) tipe data sevelum dikirim ke Controller Method
+- Untuk menggunakan Pipe, kita bisa tambahkan Pipe di decorator @Query, @Body dan @Param
+
+** Build-in Pipe **
+- NestJS sendiri sudah menyediakn banyak Pipe di NestJS, sehingga kita tidak perlu membuat manual, kecuali memang ada Pipe yang belum tersedia
+- Contoh Pipe yang sudah disediakan NestJS seperti: ParseFloatPipe, ParseBoolPipe, ParseArrayPipe, ParseUUISPipe, ParseEnumPipe, DefaultValuePipe, ParseFilePipe
+
+** Membuat Pipe **
+- Pada kasus kita butuh membuat Pipe sendiri, kita bisa membuat Pipe dengan cara membuat class turunan dari PipeTransform
+- Atau kita bisa gunakan perintah : nest generate pipe name path
+
+** Global Pipe **
+- Jika kita ingin menambahkan Pipe yang bisai digunakan di semua Paramter di Controller Method, kita bisa guakan @UserPipes() di Controller Method
+- Jika kita ingin menembahkan Pipe unag bis digunakna di semua Class Controller, kita bisa gunakan @UserPipes() di Controller
+- Atau jika kita ingin menambahkan Pipe secara Global, kita bisa registrasikan ke NestJS Application mengguankan useGlobalPipes()
+- Perlu diperhatikan, saat kita menggunakn Pipe secara global, kita harus melakukan pengecekan secara hati-hati, karena perbedaan tipe data bisa menyebabkan error pada Pipe
+
+** NOTE **
+- user.controller.ts/getByID
+- user.controller.ts/login
+- login.model.ts
+- validation.pipe.ts

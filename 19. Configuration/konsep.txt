@@ -1,0 +1,25 @@
+** Consiguration **
+- Saat membuat aplikasi, kita pasti membutuhkan konfigurasi yang dinamis
+- Contoh misal username dan password untuk database
+- Salah satu praktik yang baik adalah  menggunakan environment variable yang bisa diakses lewat NodeJS process.env
+- Dalam aplikasi NodeJS, salah satu hal yang biasa selain menggunakan environment variable adlaah menggunakan .env file, contoh seperti di Prisma
+- NestJS memiliki fitur untuk membaca file .env yang secara otomatis
+
+** NestJS Config **
+- Untuk menggunakan fitur NestJS Configuration, kita perlu menginstall library nya terlebih dahulu : npm install @nestjs/config
+- Selanjutnya, kita perlu meregistrasikan ConfigModule ke AppModule aplikasi yang kita buat
+- Selutuh konfigurasi dari .env bisa kita baca menggunakan class ConfigService
+
+** NOTE **
+- app.module.ts
+- connection.ts
+- user.module.ts
+- .env
+
+** Application **
+- NestJS Application, selain sebagai aplikasi, kita juga bisa mengambil provider menggunakan NestJS Application
+- Contoh, misal kita ingin mengubah port web menjadi dinamis
+
+** NOTE **
+- main.ts
+- .env

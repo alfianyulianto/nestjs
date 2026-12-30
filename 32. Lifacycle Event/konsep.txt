@@ -1,0 +1,18 @@
+** Lifecycle Event **
+- Semua objcet yang di manage oleh NestJS memiliki alur hidup (lifecycle), seperti Module, Controller atau Provider
+- Ini sangat berguna ketika kita ingin menambahkan aksi ketika lifecycle terjadi
+
+** Daftar Lifecycle **
+- OnModuleInit dipanggil setelah semua module sudah di load
+- OnApplicationBootstrap dipanggil setelah semua module di inisialisasi sebelum menerima koneksi
+- OnModuleDestroy dipanggil setelah menerima sunyal penghentian
+- BeforeApplicationShutdown dipanggil setelah OnModuleDestroy, semua handler telah selesai dan semua koneksi akan ditutup
+- OnApplicationShutdown dipanggil setelah semua koneksi ditutup
+
+** Shutdown Hook **
+- Secara default, OnModuleDestroy, BeforeApplicationShutdown, dan OnApplicationShutdown akan dieksekusi ketika memanggil app.close()
+- Pada beberapa kasus, misal kita menghentikannya menggunakan signal termination, seperti pada Kubernetes atau menggunakan Ctrl+C, maka kita harys mengaktifkan shutdown hook pada NestJS Application
+
+** NOTE **
+- prisma.service.ts
+- mani.ts

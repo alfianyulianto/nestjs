@@ -1,0 +1,10 @@
+** Provider **
+- Provider adalah konsep yang sangat dasar di NesjJS
+- Banyak class di aplikasi NestJS bisa dianggap sebagai Provider, contoh misal Service, Repository, Factory, Helper, dan lain-lain
+- Ide utama kenapa dibuat konsep Provider adalah agar object dari Provider bisa di-inject sebagai dependency ke object lainnya (Controller, atau Provider lain)
+
+** Membuat Provider **
+- Untuk membuat Provider, kita bisa membuat Class dengan decorator @Injectable()
+- Semua provider harus diregistrasikan pada Module agar bisa dibuat secara otomatis oleh NestJS
+- Untuk membuat secara otomatis, kita bisa gunakan perintah : nest generate provider nama path
+- Khusus untuk provider jenis Service, bisa juga menggunakan perintah : nest generate service name path

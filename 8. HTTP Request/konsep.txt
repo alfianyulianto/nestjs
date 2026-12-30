@@ -1,0 +1,16 @@
+** Express HTTP Reuest **
+- Saat membuat Routing, biasanya kita ingin mendapatkan informasi yang dikirim oleh pengguna, baik itu Query Param, Headers, Request Boy, dan lain-lain
+- Karena NestJS secara default menggunakan Express, kita bisa menambahkan parameter express.Request dan menggunakan decorator @Req()
+- REKOMENDASIL : Walaupun kita bisa mengguankan object express.Request, namun direkomendasikan kita langsung menyeburkan data yang dibutuhkan di parameter mengguanakan Decorator yang sudah disediakan oleh NestJS
+
+** Request Decorator **
+- @Req() untuk express.Request
+- @Param(key?) untuk req.params.key?
+- @Body(key?) untuk req.body.key?
+- @Query(key?) untuk req.query.key?
+- @Header(key?) untuk req.header.key?
+- @IP() untuk req.ip
+- @HostParam() untuk req.hosts
+
+** NOTE **
+- user.controller.ts

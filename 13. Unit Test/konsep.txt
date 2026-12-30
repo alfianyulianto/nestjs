@@ -1,0 +1,15 @@
+** Unit Test **
+- Saat kita membuat Constroller menggunakan perintah nest, secara otomatis akan dibuatkan template untuk unit test nya
+- NestJS menggunakan Jest sebagai framework untuk Unit Testing nya
+- https://docs.nestjs.com/fundamentals/testing#testing-utilities
+
+** Kekurangan Unit Test **
+- Saat menggunakna Unit Test, beberapa hal kadang akan menyilitkan untuk dilakukan, misal jika di Controller kita menggunakna parameter express.Request atau express.Response
+- Make kita harus menggunakan Mock object
+- Contoh kita bisa menggunakan
+- https://www.npmjs.com/package/node-mocks-http
+- npm install node-mocks-http --save-dev
+- npm install @types/node @types/express --save-dev
+
+** NOTE **
+- user.controller.spec.ts

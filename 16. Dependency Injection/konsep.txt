@@ -1,0 +1,19 @@
+** Dependency Injection **
+- Dependency Injection adalah konsep dimana object membutuhkan object lain, misal UserController membutuhkan UserService
+- NestJS bisa melakukan Dependency Injection secata otomatis, kita cukup tambahkan Provider yang dibutuhkan pada Constructor
+- Secara otomatis NestJS akan melakukan inject (memasukan) Object (dependency) yang dibutuhkan secara otomatis
+- Semua Module, Controller dan Provider, akan dibuat sebagi singleton object secara otomatis oleh NestJS
+
+** Property-based Injection **
+- Secara default, NestJS akan menggunakan Constructor Parameter untuk melakukan Dependency Injection
+- Namun NestJS juga mendukung Property-based Injection, dimana bisa melakukan Dependency Injection melalui property/attribute
+- Kita bisa menambahkan decorator @Inject() pada propterty-nya
+
+** Optional **
+- Secara default, dependency yang dibutuhkan itu wajib diisi oleh NestJS, jita ternyata dependency yang dibutuhkan itu tidak ada, maka NestJS akan menganggap error
+- Namu pada kasus dependency nya bersifat optional (tidak wajib), maka kita bisa menmabahkan decorator @Optional()
+- Secara otomatis dependency tersebut akan dianggap optional (tidak wajib), artinya jika tidak ada object dependency nya, maka NestJS tidak akan melakukan error
+
+** NOTE **
+- user.controller.ts
+- user.controller.spec.ts

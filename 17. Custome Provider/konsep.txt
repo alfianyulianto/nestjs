@@ -1,0 +1,45 @@
+** Costome Provider **
+- Kadang saat kita membuat Provider, ada kasus Provider yang ingin kita buat agak sedikit kompleks, sehingga tidak bisa hanya dengan menyebutkan nama Class nya saja
+- Atau bahkan tidak bisa ditambahkan decorator @injectable(), karena misal Class tersebut memiliki library third partu, contoh RedisClient, MongoClient, PrismaClient, dan lain-lain
+- Untungnya, NestJS mendukung pembuatan Custom Provider, sehingga kita bisa dengan mudah membuat dependency dengan beberapa cara
+
+** Standard Provider **
+- Cara pertama untuk membuat depedency adalah dengan cara Standard Provider
+- Cara ini adalah cara yang sebelumnya seudah kita lakukan di mater Provider
+- Kita bisa menyebutkan langsung nama Class nya di attribute provider di Module
+
+** NOTE **
+- user.service.ts
+- user.module.ts
+
+** Class Provider **
+- Class Provider adalah cara membuat Provider dengan menentukan Class yang ingin kita gunakan, ini cocok ketika ingin menggunakan Class yang berbeda-beda untuk jenis Dependency
+- Misal kita punya  Abstract Class Connection, tapi kita punya class implementasi MySQLConnection dan MongoDBConnection, kita bisa guanakan Class Provider untuk menentukan Class mana yang ingin kita gunakan misalnya
+
+** NOTE **
+- connection.ts
+- user.controller.ts
+- user.module.ts
+
+** Value Provider **
+- Value Provider adalah membuat depedency dari value (object) yang sudah ada
+- Musal kita sudah memiliki sebuah object, dan kita ingin membuat object tersebut dijadikan sebagai dependency Provider, maka kita bisa gunakan Value Provider
+
+** NOTE **
+- mail.service.ts
+- user.controller.ts
+- user.module.ts
+
+** Factory Provider **
+- Factory Provider adalah mekanisme membuat dependency, dengan menyediakan function yang akan dipanggil untuk membuat object dependency-nya, atau kita sebuat sebagai Factory Method
+- Jika pada Factory Methode tersebut kita butuh dependency lain, kita bisa sebutkan juga dengan menggunakan attribute inject
+
+** NOTE **
+- user-repository.ts
+- user.controller.ts
+- user.module.ts
+
+** Alias Provider **
+- Alias Provider adalah membuat dependency dengan nama yang berbeda untuk object provider yang sama
+- Ini cocok ketika kita butuh menggunakan dependeny yang sama, untuk nama provider yang berbeda-beda
+- Untk nama Alias yang berbeda dengan nama Class, kita bisa menggunakan @Inject(nameAlias) ketika butuh melakukan dependency injection nya

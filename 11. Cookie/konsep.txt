@@ -1,0 +1,3 @@
+** Cookie **
+- Bawaan dari ExpressJS tidak medukung Cookie, oleh karena itu kita harus gunakan library tambahan seperti cookie-parser
+- Untuk menggunakannya di NestJS, kita bisa tambahkan ke app di file main.ts

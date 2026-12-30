@@ -1,0 +1,23 @@
+** Pengenalan NestJS **
+- Nest (NestJS) adalah framework untuk membuat aplikasi berbasis server menggunakn NodeJS yang effisien
+- NestJS menggunakan TypeScript sebagai bahasa pemograman utamanya, namun tetap juga bisa mengguanakn bahasa pemogramman JavaScript
+- NestJS merupakan salah satu framework yang sangat populer dikalangan programmer TypeScript
+- https://nestjs.com/
+
+** Kenapa Butuh Framework **
+- Sebelumnya di kelas TypeScript dan NodeJS kita pernah studi kasus membuat RESTful API
+- Jika teman-teman perhatikan, setiap orang atau bahkan setiap perusahaan, mungkin akan melakukan cara yang berbeda ketika membuat aplikasi, walaupun hasil akhirnya atau tujuannya sama
+- Hal ini karena tidak ada kerangka kerja (framework) yang jelas, sehigga tiap orang bisa bekerja sesuai caranya masing-masing
+- Dengan mengguankan framework, maka semua orang akan dipaksa mengikuti kerangka kerja yang sudah disediakan oleh framework-nya
+
+** Keuntungan Menggunakan Framework **
+- Setiap orang akan menggunakan cara yang sama dalam bekerja, tidak akan ada perbedaan tentang cara kerjanya lagi
+- Ketika merekrut orang baru, maka aorang baru tersebut akan meudah beradaptasi karena kerangka kerja yang diguanakn sudah umum diguanakan
+
+** NestJS Internal **
+- NestJS adalah framework yang secara internal (teknologi didalamnya) sebenarnya menggunakan library yang sudah banyak diguanakn di dunia NodeJS
+- Contohnya NestJS mengguakan ExpressJS sebagai HTTP Handler nya
+- NestJS mengguakan Jest sebagai libraray unit test nya
+- NestJS bisa diintegrasikan dengan Prisma untuk database nya
+- Dan NestJS juga bisa diintegrasikan dengan Winston untuk logging nya
+- Oleh karena itu belajar NestJS akan sangat mudah karena sebelumnya kita sudah belajar banyak library populer di keasl NodeJS dan TypeScript

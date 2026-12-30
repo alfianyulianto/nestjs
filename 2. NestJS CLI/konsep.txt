@@ -1,0 +1,10 @@
+** NestJS CLI **
+- Saat kita belajar TypeScript salah satu hal yang menjengkelkan adalah setup project, karena banyak yang harus dilakukan
+- Untungnya, NestJS menyediakan libaray bernama NestJS CLI (Command Line Interface)
+- NestJS merupakan libaray yang bisa kita install di komputer menggunakan Node Package Manager
+- https://github.com/nestjs/nest-cli
+- https://docs.nestjs.com/cli/overview
+
+** Menginstall NestJS CLI **
+- Untuk menginstall NestJS CLI kita bisa mengguakan pertintah: npm install -g @nestjs/cli
+- Setelah terinstall, kita bisa mengakses NestJS CLI via terminal dengan perintah : nest

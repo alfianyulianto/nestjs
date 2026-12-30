@@ -1,0 +1,15 @@
+** Dynamic Module **
+- Sebelumnya kita melihat beberapa Module seperti ConfigMOdule dan WinstonModule menggunakan method ketika membuat Module nya
+- Hal itu dinamakan Dynamic Module
+- Dynamic Module adalam mekanisme membuat Module secara dinamis, sehingga kita bisa menentukan Provider atau Controller secara runtime berdasarkan parameter yang diberika oleh pengguna
+
+** Membuat Dynamic Module **
+- Untuk membuat Dynamic Module, kita bisa membuat function yang return object DynamicModule
+- Apa yang juta buat pada Moudle biasa bisa kita lakukan juga dengan DynamicModule
+- https://github.com/nestjs/nest/blob/master/packages/common/interfaces/modules/dynamic-module.interface.ts
+- https://github.com/nestjs/nest/blob/master/packages/common/interfaces/modules/module-metadata.interface.ts
+- https://github.com/gremo/nest-winston/blob/main/src/winston.module.ts
+
+** NOTE **
+- app.module
+- validation.module.ts

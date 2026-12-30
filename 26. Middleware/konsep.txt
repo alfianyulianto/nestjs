@@ -1,0 +1,16 @@
+** Middleware **
+- Middleware di NestJS sama seperti Middleware di ExpressJS
+- Middleware mendukung Dependency Injection, sehingga kita bisa menambahkan dependency Provider jika dibutuhkan
+- Untuk membuat Middleware, kita bisa membuat class turunan dari NestMiddleware
+- Atau bisa menggunakan perintah : nest generate middleware name path
+
+** Registrasi Middleware **
+- Decorator @Module tidak memiliki atribute untuk meregisrasikan Middleware
+- Untuk menregistrasikan Middleware, kita harus membuat Module turunan dari interface NestModule
+- Dalam method configure(MiddlewareConsuumer), kita bisa registrasikan Middleware yang ingin kita gunakan, dan ke route mana kita ingin menambahkan Middleware
+- Route untuk Middleware bisa menggunakan type Controller atau path
+- Path bisa menggunakan * (asterisk) sebagai wildcard dan akan cocok dengna kombinasi kareakter apapun
+
+** NOTE **
+- log.middleware.ts
+- app.module.ts

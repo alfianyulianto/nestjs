@@ -1,0 +1,67 @@
+###
+POST http://localhost:3000/api/users
+
+###
+GET http://localhost:3000/api/users/sample
+
+###
+GET http://localhost:3000/api/users/hello?first_name=Alfian&last_name=Yulianto
+
+###
+GET http://localhost:3000/api/users/hello-with-request?name=Alfian Yulianto
+
+###
+GET http://localhost:3000/api/users/alfian
+
+###
+GET http://localhost:3000/api/users/sample-response
+
+###
+GET http://localhost:3000/api/users/sample-response-json
+
+###
+GET http://localhost:3000/api/users/redirect
+
+###
+GET http://localhost:3000/api/users/redirect2
+
+###
+GET  http://localhost:3000/api/users/hi?name=Alfian
+
+###
+GET http://localhost:3000/api/users/get-cookie
+Cookie: Login=s%3Atrue.GLffUCdjefND%2BXcR3FT%2B6blxJfwzZmuRF3CNSlJmjJE
+
+###
+GET http://localhost:3000/api/users/set-cookie
+
+###
+GET http://localhost:3000/api/users/get-signed-cookie
+
+###
+POST http://localhost:3000/api/users/create
+Content-Type: application/json
+
+{
+
+}
+###
+#{
+#  "first_name": "Alfian",
+#  "last_name": "Yulianto"
+#}
+
+
+###
+POST http://localhost:3000/api/users/login?name="Alfian Yulianto"
+Content-Type: application/json
+
+{
+  "username": "alfian",
+  "password": "rahasia"
+}
+
+###
+GET http://localhost:3000/api/users/current
+X-Username:1
+

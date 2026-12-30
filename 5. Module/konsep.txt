@@ -1,0 +1,10 @@
+** Module **
+- Module merupakan class yang menggunakan annotation @Module
+- NestJS membagi struktur aplikasi menjadi modular dengan menggunaakn konsep Module
+- Setiap aplikasi NestJS akan memiliki module utama (Application Module), dan selanjutnya module utama tersebut akan melakukan import module-module lainnya
+- https://docs.nestjs.com/modules
+
+** Membuat Module **
+- Untuk membuat module baru,caranya cukup mudah, kita bisa membuat class dengan annotation @Module pada import di Application Module
+- Ataua cara lebih mudah adalah menggunakan perintah : nest generate module nama path
+- Misal kita akan membuat module user di path utama (src), shingga tidak perlu menyebutkan path nya, kita bisa guankan perintah : nest generate module user

@@ -1,0 +1,14 @@
+** Decorator **
+- Salah satu fitr=ur yang sangat membedakan saat kita menggunakna NestJS dibandingkan menggunakan ExpressJS secara manual adalah fitur Decorator
+- NestJS memanfaatkan Decorator hampir disemua bagian
+- Sebenarnya proposal JavaScript Decorator itu sendiri belum resmi disepakati oleh semua kalangan
+- Namun Decorator sudah mulai banyak diguankan, salah satunya di NestJS
+- https://github.com/tc39/proposal-decorators
+
+** Decorator Secara Singkat **
+- Secara singkat, decorator adalah fitur untuk menambahkan metadata (informasi tambahan)
+- pada kose program yang kita buat
+- Caranya bisa diawali dengan @ lalu diikuti dengan nama Decorator nya, atau bisa disebut juga dengan annotation
+- Decorator bisa diguanakan di berbagai bagian, seperti Class, Function, Parameter, Constructor dan lain-lain
+- Saat menggunakan NestJS, kita akan banyak sekali mengguankan Decorator
+- Kita akan bahasa secra bertahap Decorator apa saja yang disediakan oleh NestJS

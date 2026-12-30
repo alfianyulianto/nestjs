@@ -1,0 +1,13 @@
+** Global Provider **
+- Sebelumnya, untuk membuat Global Filter, Interceptor, Guard dan Pipe, kita bisa tambahkan ke NestJS Application
+- Hanya saja, ada masalah jika kita membuat object manual dan menambahkannya secara manual ke NestJS Application
+- Masalahnya adalah, kita tidak bisa memanfaatkan Dependency Injection milik NestJS
+
+** Provider Alias **
+- NestJS memiliki alias name untuk Global Provider sehingga kita tidak perlu menambahkan secara manual lewat NestJS Application
+- Kita bisa menggunakan cara biasa ketika membuat Provider
+- Namun, nama Provider sudah ditentukan menggunakan nama alias yang sudah disediakan oleh NestJS
+
+** NOTE **
+- app.module.ts
+

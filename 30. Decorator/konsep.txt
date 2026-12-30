@@ -1,0 +1,13 @@
+** Custome Decorator **
+- Sebelumya kita tahu bahwa NestJS sudah menyediakan banyak sekali Decorator yang kita gunakan di dalam Controller
+- kadang, ada kebutuhan misal kita menmabahkan attribute ke Request di Middleware, lalu datanya ingin kita ambil di Controller tanpa hatus menggunaka express.Request
+- sekarang kita akan cpba membuat Custome Decorator untuk mengambil data user yang sudah login, sehingga kita tidak perlu lakukan di Middleware
+
+** Membuat Custome Decorator **
+- Untuk membuat Custom Decorator kita bisa menggunakan function createParamDecorator
+
+** NOTE **
+- auth.middleware.ts
+- auth.decorator.ts
+- app.module.ts
+- user.controller.ts/current

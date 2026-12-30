@@ -1,0 +1,11 @@
+** View **
+- NestJS memiliki template engine untuk memguat View, namun karena menggunakna ExpressJS, kita bisa menggunakan template engine yang bisa diintegrasikan dengan ExpressJS
+- Kita bisa menggunakan Mastache untuk template engine nya
+
+** Menambah Libray Mustache **
+- Kita bisa tambahkan library Mustache ke project yang kita buat L npm install mustache-express
+- Dan kita bisa tambahkan auto complate untuk Mustache : npm install --save-dev @types/mustache-express
+
+** NOTE **
+- user.controller.ts
+- /views

@@ -1,0 +1,10 @@
+** Reflector **
+- Sebelumnya kita sudah tahu cara menggunakan dan membuat Decorator
+- Salah satu fitur yang bermanfaat di NestJS adalah Reflector, yang bisa diintegrasikan dengan Decorator
+- Reflector adalah fitur di NestJS yang bisa digunakan untuk mempermudah kita membuat dan mengakses Decorator
+- Contoh, sebelumnya kita sudah membuat sebuah RoleGuard, sebenarnya ada masalah dengan RoleGuard, yaitu kita harus membuat new RoleGuard di setiap handler, yang artinya akan banyak sekali object yang dibuat dan otomatis akan membutuhkan banyak memory
+- Kita bisa membuat singleton RoleGuard, dan membuat Decorator bantuan menggunakan Reflector
+
+** NOTE **
+- roles.decorator.ts
+- user.controller.ts/current

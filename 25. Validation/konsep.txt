@@ -1,0 +1,11 @@
+** Validation **
+- NestJS sendiri tidak memiliki fitur untuk melakukan Validation
+- Nameun karena NestJS menggunakan konsep Module, jadi untuk menambahkan Validation ke aplikasi NestJS sangat mudah, kita cukup buat Module untuk ditambahkan ke aplikasi NestJS kita
+- Ada banyak libarary yang banyak digunakan programmer NestJS untuk melakukan validasi, misal :
+- https://github.com/typestack/class-validator
+- https://github.com/colinhacks/zod
+- npm install zod
+
+** NOTE **
+- validation.module.ts
+- validation.service.ts

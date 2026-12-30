@@ -1,0 +1,10 @@
+** Integration Test **
+- Selain menyediakan Unit Test, saat kita membuat project NestJS secara otomatis NestJS membuatkan Integration pada folder test
+- Intrgration Test di project NestJS menggunakan Jest dan Supertest
+- Hal ini sering kita praktekan pada kelas-kelas NodeJS dan TypeScript, sehingga akan sangat mudah dilakukan
+- Secara default, namun file Integrration Test di NestJS diakhiri dengan nama file e2e-spec.ts
+- e2e singkatan dari End to End
+- Kita bisa mengubah semua konfigurasi pada file test/jest-e2e.json
+
+** NOTE **
+- test/app.e2e-spec.ts

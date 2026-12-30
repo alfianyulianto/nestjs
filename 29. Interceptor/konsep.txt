@@ -1,0 +1,23 @@
+** Interceptor **
+- Interceptor mirip seperti Middleware, yang membedakan adalah, Interceptor bis merubah Response
+- Middleware hanya mengelola Request dan meneruskan ke Middleware selanjutnya atau ke Controller
+- Sedangkan Interceptor bisa menerima Response dari Controller, dan mengubah Response sebelum diberikan ke Client atau pengguna
+
+** Membuat Interceptor **
+- Untuk membuat Interceptor, kita bisa membuat class turunan dari interface NestInterceptor
+- Atau kita bisa gunakan perintah : nest generate interceptor path
+- Untuk menggunakan Interceptor, kita bisa gunakan @UseIntereptors() di Controller Method atau di Controller
+
+** RxJ (Reactive Extensions Libaray for JavaScript) **
+- NestJS menggunakan RxJS ketika membuat Interceptor
+- Jika kita sudah terbiasa menggunakan RxJS, maka akan sangat terbantu
+- Jika kita belum terbiasa menggunakan RxJS, tidak perlu khawatir, karena cara penggunaannya sebenarnya sederhana, hampur mirip dengan ketika menggunakan tipe data Array
+- https://rxjs.dev/
+
+** Global Interceptor **
+- Saat kita gunakan @UserInterceptors() di Controller, secara otomatis, semua Controller Method akan menggunakan Interceptor yang sama
+- Namnu jika kita ingin menggunakan Interceptor secara global, kita bisa gunakan useglobalInterceptors() di NestJS Application
+
+** NOTE **
+- time.interceptor.ts
+- user.controller.ts/login
